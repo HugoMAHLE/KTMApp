@@ -1,0 +1,11 @@
+{
+  "name": "ktm-web",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=@ktm-web/frontend",
+    "build": "npm run build --workspace=@ktm-web/frontend",
+    "start": "npm run start --workspace=@ktm-web/backend"
+  }
+}
